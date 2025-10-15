@@ -1,0 +1,15 @@
+{
+    "name": "client-tracker",
+    "description": "test php",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ezh"
+        }
+    ],
+    "require": {}
+}
